@@ -1,3 +1,3 @@
 User-agent: *
 Disallow:
-Sitemap: https://noor.github.io/sitemap.xml
+Sitemap: https://marwaelbry1990-star.github.io/noor.github.io/sitemap.xml
